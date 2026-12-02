@@ -1,0 +1,1 @@
+yolo detect train data=C:\Users\grosal\Downloads\test_yolo\dataset\dataset.yaml model=yolo26n.pt epochs=800 project=C:\Users\grosal\Downloads\test_yolo\output
